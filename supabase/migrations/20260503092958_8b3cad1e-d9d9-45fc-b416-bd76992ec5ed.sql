@@ -1,0 +1,9 @@
+DROP FUNCTION IF EXISTS public.notify_new_product_review() CASCADE;
+DROP TABLE IF EXISTS public.wishlists CASCADE;
+DROP TABLE IF EXISTS public.product_reviews CASCADE;
+DROP TABLE IF EXISTS public.referrals CASCADE;
+DROP TABLE IF EXISTS public.saved_addresses CASCADE;
+DROP TABLE IF EXISTS public.push_subscriptions CASCADE;
+DROP TABLE IF EXISTS public.push_templates CASCADE;
+DROP TABLE IF EXISTS public.push_broadcast_logs CASCADE;
+DROP TABLE IF EXISTS public.push_prompt_events CASCADE;

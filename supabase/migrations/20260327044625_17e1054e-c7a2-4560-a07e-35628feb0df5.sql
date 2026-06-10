@@ -1,0 +1,1 @@
+ALTER TABLE public.sms_logs ADD COLUMN IF NOT EXISTS sent_by_email text;

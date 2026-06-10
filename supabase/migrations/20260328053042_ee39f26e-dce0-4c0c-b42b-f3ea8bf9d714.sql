@@ -1,0 +1,1 @@
+DROP TRIGGER IF EXISTS trigger_log_order_notification ON public.orders;

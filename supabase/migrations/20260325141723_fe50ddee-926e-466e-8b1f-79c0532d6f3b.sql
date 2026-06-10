@@ -1,0 +1,1 @@
+ALTER TABLE public.order_edit_locks ADD COLUMN IF NOT EXISTS user_photo text;

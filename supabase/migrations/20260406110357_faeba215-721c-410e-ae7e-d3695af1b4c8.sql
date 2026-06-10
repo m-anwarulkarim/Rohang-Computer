@@ -1,0 +1,7 @@
+UPDATE categories SET image = 'https://hhvodresdiredaopjooq.supabase.co/storage/v1/object/public/product-images/site-assets/categories/flower-seeds.webp' WHERE id = '296fa008-7c73-4b9c-bcab-0bca0cb36b5f';
+UPDATE categories SET image = 'https://hhvodresdiredaopjooq.supabase.co/storage/v1/object/public/product-images/site-assets/categories/exotic-seeds.webp' WHERE id = '3fe8c962-e9f4-49b7-9e01-5630c29e5fea';
+UPDATE categories SET image = 'https://hhvodresdiredaopjooq.supabase.co/storage/v1/object/public/product-images/site-assets/categories/local-seeds.webp' WHERE id = '2ea5ebb2-c26b-4ca1-98b7-4732e27cb8dc';
+UPDATE categories SET image = 'https://hhvodresdiredaopjooq.supabase.co/storage/v1/object/public/product-images/site-assets/categories/vegetable-seeds.webp' WHERE id = '553934f8-3c5c-45ee-917f-6f5321c3a7fc';
+UPDATE categories SET image = 'https://hhvodresdiredaopjooq.supabase.co/storage/v1/object/public/product-images/site-assets/categories/garden-tools.webp' WHERE id = '1ab70d3d-8856-44fb-8d60-1507e1bc091b';
+UPDATE categories SET image = 'https://hhvodresdiredaopjooq.supabase.co/storage/v1/object/public/product-images/site-assets/categories/combo-package.webp' WHERE id = 'f22468fb-cae3-4070-ac71-a052ca31d275';
+UPDATE categories SET image = 'https://hhvodresdiredaopjooq.supabase.co/storage/v1/object/public/product-images/site-assets/categories/others.webp' WHERE id = 'f895fdd7-9bd0-4f56-8a67-759a2fb7dfe7';

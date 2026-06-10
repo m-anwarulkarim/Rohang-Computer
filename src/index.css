@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Rohang Computer — Ink & Paper design system */
+@layer base {
+  :root {
+    /* Surfaces */
+    --background: 0 0% 100%;         /* pure white, clean */
+    --foreground: 217 39% 14%;       /* navy ink */
+    --surface: 0 0% 100%;
+    --surface-foreground: 217 39% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 217 39% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 217 39% 14%;
+
+    /* Brand — from logo */
+    --primary: 217 39% 14%;          /* #162032 navy */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 53 100% 50%;        /* #FFE000 yellow */
+    --secondary-foreground: 217 39% 14%;
+    --accent: 53 100% 50%;
+    --accent-foreground: 217 39% 14%;
+
+    --muted: 210 20% 96%;
+    --muted-foreground: 217 15% 40%;
+
+    --destructive: 0 75% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 90%;
+    --input: 210 20% 90%;
+    --ring: 217 39% 14%;
+
+    --radius: 0.75rem;
+
+    /* Effects */
+    --shadow-card: 0 4px 24px -8px hsl(217 39% 14% / 0.10);
+    --shadow-elevated: 0 12px 40px -12px hsl(217 39% 14% / 0.22);
+    --gradient-hero: linear-gradient(135deg, hsl(217 39% 14%) 0%, hsl(217 45% 22%) 100%);
+    --gradient-paper: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(210 20% 98%) 100%);
+  }
+
+  .dark {
+    --background: 217 39% 10%;
+    --foreground: 0 0% 98%;
+    --surface: 217 39% 14%;
+    --card: 217 39% 14%;
+    --card-foreground: 0 0% 98%;
+    --popover: 217 39% 14%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 53 100% 50%;
+    --primary-foreground: 217 39% 14%;
+    --secondary: 217 39% 22%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 217 30% 20%;
+    --muted-foreground: 0 0% 70%;
+    --border: 217 30% 22%;
+    --input: 217 30% 22%;
+    --ring: 53 100% 50%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Anek Bangla', system-ui, sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Anek Bangla', system-ui, sans-serif;
+    @apply font-bold tracking-tight text-foreground;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+  .shadow-card { box-shadow: var(--shadow-card); }
+  .shadow-elevated { box-shadow: var(--shadow-elevated); }
+  .bg-gradient-hero { background: var(--gradient-hero); }
+  .bg-gradient-paper { background: var(--gradient-paper); }
+}

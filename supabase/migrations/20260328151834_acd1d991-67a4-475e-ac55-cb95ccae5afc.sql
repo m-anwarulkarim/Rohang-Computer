@@ -1,0 +1,1 @@
+UPDATE orders SET delivery_status = 'unknown_approval_pending' WHERE order_id IN ('AB1216','AB1214','AB1162') AND is_deleted = false;

@@ -1,0 +1,1 @@
+UPDATE public.orders SET status = 'entry_done' WHERE status = 'shipped' AND is_courier_entered = true AND delivery_status = 'pending' AND is_deleted = false;

@@ -1,0 +1,1 @@
+DROP FUNCTION IF EXISTS public.match_rag_chunks(extensions.vector, double precision, integer);

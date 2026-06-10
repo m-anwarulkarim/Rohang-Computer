@@ -1,0 +1,4 @@
+ALTER TABLE public.product_variations 
+  ADD COLUMN IF NOT EXISTS image text DEFAULT NULL,
+  ADD COLUMN IF NOT EXISTS offer_price numeric DEFAULT NULL,
+  ADD COLUMN IF NOT EXISTS note text DEFAULT NULL;

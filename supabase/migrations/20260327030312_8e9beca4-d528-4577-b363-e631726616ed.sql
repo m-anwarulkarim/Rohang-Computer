@@ -1,0 +1,1 @@
+ALTER TABLE public.categories ADD COLUMN display_name text;

@@ -1,0 +1,1 @@
+DELETE FROM incomplete_orders;

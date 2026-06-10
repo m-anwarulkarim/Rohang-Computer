@@ -1,0 +1,1 @@
+UPDATE public.products SET product_image = 'https://shikderseeds.com/wp-content/uploads/2026/01/Pepe-600x600-1-300x300.jpg' WHERE sku = 'SH397';

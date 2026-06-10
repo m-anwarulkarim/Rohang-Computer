@@ -1,0 +1,1 @@
+ALTER TABLE public.orders ADD COLUMN courier_remarks TEXT DEFAULT NULL;

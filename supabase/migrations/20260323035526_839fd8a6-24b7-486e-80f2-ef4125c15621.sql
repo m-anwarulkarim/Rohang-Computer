@@ -1,0 +1,1 @@
+ALTER TABLE public.orders ADD COLUMN last_status_changed_by uuid DEFAULT NULL;

@@ -1,0 +1,1 @@
+ALTER TABLE public.orders ADD COLUMN district text, ADD COLUMN thana text, ADD COLUMN delivery_area text;

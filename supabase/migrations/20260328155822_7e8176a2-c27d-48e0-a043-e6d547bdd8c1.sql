@@ -1,0 +1,1 @@
+UPDATE orders SET delivery_status = 'pending' WHERE delivery_status = 'on_the_way' AND is_deleted = false;

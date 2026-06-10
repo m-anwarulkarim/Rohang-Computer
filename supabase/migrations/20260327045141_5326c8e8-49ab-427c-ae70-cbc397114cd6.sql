@@ -1,0 +1,1 @@
+ALTER TABLE public.sms_logs RENAME COLUMN sent_by_email TO sent_by_admin;
